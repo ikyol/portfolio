@@ -155,8 +155,8 @@ const en = {
       },
       {
         title: "AI integrations",
-        text: "Chatbots, knowledge-base assistants and LLM-powered automation built into your product or processes.",
-        tags: ["LLM APIs", "RAG", "Automation"],
+        text: "Chatbots, knowledge-base assistants, AI voice-over and speech recognition, LLM-powered automation built into your product or processes.",
+        tags: ["LLM APIs", "RAG", "Voice AI", "Automation"],
       },
       {
         title: "Performance & code audit",
@@ -177,12 +177,14 @@ const en = {
       {
         name: "Makor",
         status: "In development",
-        text: "A PWA for learning languages in the spirit of Duolingo: short lessons, a personal dictionary, practice exercises and an AI mentor that guides with questions instead of giving answers.",
+        text: "A PWA for learning languages in the spirit of Duolingo: short lessons, reading with every word explained, AI voice-over and an AI mentor that guides with questions instead of giving answers.",
+        tech: "FastAPI, PostgreSQL, Celery and Redis, a React and TypeScript PWA, a Telegram bot on aiogram, LLM API, Azure Speech, an open-source speech synthesis model, Whisper, Docker.",
         features: [
-          "Works on phone and desktop, installs like an app",
-          "Personal dictionary built from the texts you read",
-          "Levels, progress and game mechanics",
-          "AI mentor right inside the lessons",
+          "AI voice-over: 5,800+ clips, each checked by a speech recognizer and redone until right",
+          "Cloud voice: correct readings in lessons up from 40 to 85 of 88",
+          "Prototype that checks the learner's pronunciation",
+          "AI mentor that links its sources",
+          "Own texts from a photo, PDF or EPUB",
         ],
       },
       {
@@ -450,8 +452,8 @@ const ru: Dictionary = {
       },
       {
         title: "AI-интеграции",
-        text: "Чат-боты, ассистенты по базе знаний и автоматизация на нейросетях — внутри вашего продукта или процессов.",
-        tags: ["LLM API", "RAG", "Автоматизация"],
+        text: "Чат-боты, ассистенты по базе знаний, ИИ-озвучка и распознавание речи, автоматизация на нейросетях — внутри вашего продукта или процессов.",
+        tags: ["LLM API", "RAG", "Голос и речь", "Автоматизация"],
       },
       {
         title: "Ускорение и аудит кода",
@@ -472,12 +474,14 @@ const ru: Dictionary = {
       {
         name: "Makor",
         status: "В разработке",
-        text: "PWA для изучения языков в стиле Duolingo: короткие уроки, личный словарь, тренировки и ИИ-наставник, который наводит вопросами, а не даёт готовые ответы.",
+        text: "PWA для изучения языков в стиле Duolingo: короткие уроки, чтение с разбором каждого слова, ИИ-озвучка и ИИ-наставник, который наводит вопросами, а не даёт готовые ответы.",
+        tech: "FastAPI, PostgreSQL, Celery и Redis, PWA на React и TypeScript, Telegram-бот на aiogram, LLM API, Azure Speech, открытая модель синтеза речи, Whisper, Docker.",
         features: [
-          "Работает на телефоне и компьютере, ставится как приложение",
-          "Личный словарь из прочитанных текстов",
-          "Уровни, прогресс и игровые механики",
-          "ИИ-наставник прямо в уроках",
+          "ИИ-озвучка: 5 800+ аудио, каждое проверяет распознаватель речи, неудачное переозвучивается",
+          "Облачный голос: верных прочтений в уроках 85 из 88 вместо 40",
+          "Прототип проверки произношения ученика",
+          "ИИ-наставник со ссылками на источники",
+          "Свои тексты с фото, из PDF и EPUB",
         ],
       },
       {
